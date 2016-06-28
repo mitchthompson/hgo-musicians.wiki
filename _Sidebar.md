@@ -8,7 +8,7 @@
 * Visual Design 
 * Staging Server Site 
 
-### Hand off
+### Hand-offs
 * Design Specifications
 * Visual Assets 
 * Final Website 
