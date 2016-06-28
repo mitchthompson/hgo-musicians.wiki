@@ -1,1 +1,0 @@
-Link for development staging server 
