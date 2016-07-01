@@ -1,5 +1,5 @@
 ### Team Deliverables 
-* Client Interview
+* [Client Interview](https://docs.google.com/document/d/136Vo38N8xQVA_3JPmc4p_aBx4k9_0aS_AgYqe_Wgph0/edit?usp=sharing)
 * [Client Staging Area](https://github.com/mitchthompson/web210/wiki)
 * Project Proposal
 * Project Schedule
