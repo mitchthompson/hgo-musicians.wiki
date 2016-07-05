@@ -3,7 +3,7 @@
 * [Client Staging Area](https://github.com/mitchthompson/web210/wiki)
 * Development Staging Server
 * Project Proposal
-* Project Schedule
+* [Project Schedule](https://github.com/mitchthompson/hgo-musicians/wiki/Project-Schedule)
 * Information Architecture
 * Content Layout (Wireframes)
 * Visual Design 
