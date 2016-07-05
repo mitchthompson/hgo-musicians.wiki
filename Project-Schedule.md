@@ -1,21 +1,24 @@
-## Week 3
+## 7/15/2016
 * Information Architecture
 * Wordpress Setup
 * GitHub Setup
 
-## Week 4
+## 7/22/2016
 * Content Layout
 * Wordpress Content & Menu System
 
-## Week 5
+## 7/29/2016
 * Visual Design Studies
 * Design Specifications
 * Visual Assets
 * Templates
 * Prototype Theme Creation
 
-## Week 6
+## 8/05/2016
 * Visual Design Implementation & Development 
 
-## Week 7 & 8
+## 8/12/2016 
 * Wordpress Integration 
+
+## 8/19/2016
+* Final Website & Hand-Off 
