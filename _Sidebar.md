@@ -5,7 +5,7 @@
 * [Project Proposal] (https://docs.google.com/document/d/1vZT1WV2bLARaD7tk5QXBP6a8nJjIkF0u2PN5KvLxFMs/edit?usp=sharing)
 * [Project Schedule](https://github.com/mitchthompson/hgo-musicians/wiki/Project-Schedule)
 * [Information Architecture](https://docs.google.com/document/d/1qdi9lArpDfMOA4Vq99Ze0cbWwBXacqBEeSWORuyOaIk/edit?usp=sharing)
-* [Content Layout (Wireframes)](https://drive.google.com/file/d/0B8_CaUGgfHvjWUh2VDFUdFhFazQ/view?usp=sharing)
+* [Content Layout (Wireframes)](https://drive.google.com/folderview?id=0B8_CaUGgfHvjMEp6eFdTaHBSTFU&usp=sharing)
 * Visual Design 
 * Staging Server Site 
 
