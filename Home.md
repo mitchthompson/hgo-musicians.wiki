@@ -2,7 +2,7 @@
     
 **CLIENT**    
 Client name: Christina Medawar    
-Organization: Musicians of the Houston Grand Opera 
+Organization: Musicians of the Houston Grand Opera    
 Website: [Musicians of the Houston Grand Opera](http://info348306.wix.com/hgoorchestra)    
     
 **TEAM**    
