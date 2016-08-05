@@ -10,6 +10,5 @@
 * Staging Server Site 
 
 ### Hand-offs
-* [Visual Design Specifications](https://drive.google.com/file/d/0B8_CaUGgfHvjUldYdzFBclJzNU0/view?usp=sharing)
-* Visual Assets 
+* [Visual Design Specifications & visual assets](https://drive.google.com/file/d/0B8_CaUGgfHvjUldYdzFBclJzNU0/view?usp=sharing) 
 * Final Website 
